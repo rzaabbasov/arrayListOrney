@@ -6,7 +6,7 @@ public class TamEdedler {
         Set<Integer> reqemler=new LinkedHashSet<>(ededler);
         Set<Integer> tekrarlanmayan=new HashSet<>(ededler);
         System.out.println(ededler);
-        System.out.println(reqemler+" LinkedHasSet elave olunma ardicıllığı qoruyur");
-        System.out.println(tekrarlanmayan+" HasSet ededleri artan sıra ilə konsula çxarır");
+        System.out.println(reqemler+" LinkedHashSet təkrarları silir, daxil edilmə sırasını qoruyur");
+        System.out.println(tekrarlanmayan+" HashSet isə elementləri hash kodlarına görə saxladığı üçün daxil edilmə sırasını qorumur.");
     }
 }
