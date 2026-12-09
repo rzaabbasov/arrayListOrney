@@ -7,5 +7,8 @@ public class TekrarlananAdlar {
         for (String rza:adlar){
             dublikatlar.add(rza.toLowerCase());
         }
+        List<String> isimler=new ArrayList<>(dublikatlar);
+        Set<String> elifbaSirasi=new TreeSet<>(isimler);
+        System.out.println(elifbaSirasi);
     }
 }
